@@ -1,10 +1,13 @@
 ---
 name: Bug report
-about: Report a problem in Local Mode (offline mode)
+about: Report a problem in the Mobius client (online or Local Mode)
 title: ''
 labels: bug
 assignees: ''
 ---
+
+**Mode**
+Online (which server? Valhalla / Dystopia / Masamune / Custom IP) or Local Mode.
 
 **Client version and build**
 For example 1.0.0. Shown in the header / title screen.

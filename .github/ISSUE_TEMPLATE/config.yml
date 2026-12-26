@@ -2,7 +2,7 @@ blank_issues_enabled: true
 contact_links:
   - name: Mobius FF Community Discord
     url: https://discord.gg/E68VuAfdes
-    about: For online / server play problems and general discussion - this tracker is for Local Mode only.
+    about: General discussion and community help.
   - name: Local Mode guide
     url: https://mobiusff.com/local-mode
     about: What Local Mode is, how to enable it, and its current settings.
