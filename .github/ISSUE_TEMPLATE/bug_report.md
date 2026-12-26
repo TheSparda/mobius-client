@@ -9,8 +9,8 @@ assignees: ''
 **Mode**
 Online (which server? Valhalla / Dystopia / Masamune / Custom IP) or Local Mode.
 
-**Client version and build**
-For example 1.0.0. Shown in the header / title screen.
+**Version the bug was reported in**
+Client version and build, for example 1.0.0. Shown in the header / title screen.
 
 **Platform**
 Android / Windows / macOS / iOS, and device model if you know it.

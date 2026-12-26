@@ -22,10 +22,10 @@ Please search the open and closed issues first - your issue may already be repor
 
 ## How issues are handled
 
-1. A report is filed here.
+1. A report is filed here, with the client version it was reported in.
 2. It is labelled (`local-mode` or `online`) and confirmed (or marked as needing more information).
 3. The fix is made in the private client repository.
-4. The issue is closed here once the fix is confirmed, with the version that contains it noted on the issue.
+4. The issue is closed here once the fix is confirmed, with the version it is fixed in noted on the issue.
 
 Labels show where an issue stands: `needs-info`, `confirmed`, `in-progress`, `fixed-in-next-release`, `duplicate`, and `not-a-bug`.
 
