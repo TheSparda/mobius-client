@@ -2,7 +2,7 @@
 
 Public issue tracker for the **Mobius Final Fantasy client** - both online / server play and **Local Mode**, the client's fully offline mode.
 
-This repository is for **bug reports and tracking only**. There is no client code here - the client is developed in a private repository, and fixes are shipped in normal client updates. Every client issue, from first report to closed, is tracked here so anyone can see what is open, what is confirmed, and what has been fixed.
+This repository is for **bug reports and tracking only**. There is no client code here, and fixes are shipped in normal client updates. Every client issue, from first report to closed, is tracked here so anyone can see what is open, what is confirmed, and what has been fixed.
 
 ## Filing an issue
 
